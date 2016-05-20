@@ -35,9 +35,12 @@ You can either use the "full" Tabula app to get these coordinates, or manually m
 
 1. Download Tabula from http://tabula.technology/ if you haven't already.
 2. Open Tabula and upload your PDF into the web page that appears.
-3. Select a table area, and when the download prompt appears, click "Advanced Options" in the lower-left.
-4. Click "Download Data As" and select "tabula-extractor Script" and save this file somewhere you can find it.
-5. Open the script you downloaded in a code editor. Go down to the **Using tabula-extractor with coordinates** section below, and you'll see that the values you want in that tutorial section are already filled in. You can use this as a starting point to process many of the same type of document, for example if you have a monthly report that is generated as separate PDFs for each month, and the table you want is located in the exact same place each time.
+3. Select your table area(s) as usual and proceed to the "Preview & Export Extracted Data" step.
+4. Under **Export Format**, select "Script" instead of CSV, and then click "Export" to download the generated code. Save this file somewhere you can find it.
+5. Open the script you downloaded in a code editor.
+  * The **Using tabula-extractor with coordinates** section below will describe how to use the command-line invocation of Tabula.
+  * Note that the script export starts each line with `tabula` instead of `java -jar /path/to/tabula.jar` — make sure you edit the script to use this `java` invocation and the correct path of the downloaded `.jar` file.
+  * The generated script contains measurements already filled in, based on what you selected in the Tabula app. You can use this as a starting point to process many of the same type of document, for example if you have a monthly report that is generated as separate PDFs for each month, and the table you want is located in the exact same place each time.
 
 ### Use **Preview**  to grab table coordinates (OS X only)
 
