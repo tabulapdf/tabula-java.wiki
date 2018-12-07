@@ -1,4 +1,4 @@
-`#! /bin/bash
+#! /bin/bash
 tabula="java -jar /usr/local/bin/tabula-1.0.3-jar-with-dependencies.jar"
 pdfpages=$(pdfinfo "${1}" | grep -F 'Pages:' | awk '{print $2}')
 pdftable=0
@@ -18,4 +18,3 @@ while read pdfpage pdfarea ; do
 		${tabula} -p ${pdfpage} -l -f CSV -a ${pdfarea} "${1}" >> "${fileout}.csv"
 done
 [ -f "${fileout}.csv" ] && unoconv -i FilterOptions=44,34,UTF-8,1 --format xls "${fileout}.csv" && rm -f "${fileout}.csv"
-`
