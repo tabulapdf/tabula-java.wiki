@@ -1,3 +1,11 @@
+Usage:
+pdftoxls.sh <PDF file>
+
+The work of the script consists of three steps:
+1. Detect of tables areas using tabula-java guess option.
+2. Recognition of tables in the found areas using tabula-java "lattice" method and writing them to a CSV file.
+3. Convert the CSV file to excel using the unoconv utility.
+
 In order for this script to work, the following utilities must be installed:
 1. [[https://stedolan.github.io/jq/][jq]]
 2. [[https://poppler.freedesktop.org/][poppler-utils]]
