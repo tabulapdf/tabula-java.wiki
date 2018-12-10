@@ -11,6 +11,6 @@ In order for this script to work, the following utilities must be installed:
 2. [[https://poppler.freedesktop.org/][poppler-utils]]
 3. [[http://dag.wiee.rs/home-made/unoconv/][unoconv]]
 4. [[https://www.libreoffice.org/][Libreoffice Calc]]
-And this [[https://github.com/tabulapdf/tabula-java/pull/265][pull]] must be applied.
+5. latest version of tabula-java from master branch with applied this [[https://github.com/tabulapdf/tabula-java/pull/265][pull]].
 
 [[https://github.com/tabulapdf/tabula-java/blob/074c0a0823988ba33147e25cdc7efc8c9094b8ba/pdftoxls.sh][pdftoxls.sh]]
