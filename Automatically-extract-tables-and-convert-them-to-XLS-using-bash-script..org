@@ -13,4 +13,4 @@ In order for this script to work, the following utilities must be installed:
 4. [[https://www.libreoffice.org/][Libreoffice Calc]]
 5. latest version of tabula-java from master branch.
 
-[[https://github.com/tabulapdf/tabula-java/blob/074c0a0823988ba33147e25cdc7efc8c9094b8ba/pdftoxls.sh][pdftoxls.sh]]
+[[https://github.com/laigor/tabula-java/blob/master/examples/pdftoxls.sh][pdftoxls.sh]]
